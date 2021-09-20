@@ -60,7 +60,7 @@
     [~tag that does not close] some text
 
 
-### All tags can have variables. Variables are parsed after a ":" character
+### Start tags can have variables. Variables are parsed after a ":" character. Variables in end tags are not allowed.
 
 **Example:**
 
