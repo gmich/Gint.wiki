@@ -97,4 +97,4 @@ TLDR
 
 [[[~date:HH:mm]]] hello world!!!!!!
 ```
-
+## ![Markup tldr](https://github.com/gmich/Gint/blob/features/out-markdown/Content/markup_tldr.png)
