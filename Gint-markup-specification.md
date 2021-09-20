@@ -1,5 +1,29 @@
 # Gint markup specification
 
+## TLDR
+
+```
+[fg.green]hello world[-fg.green]!!!!!!
+
+[~br]
+
+[fg.green]hello world[-]!!!!!!
+
+[~br]
+
+[fg.red,bg:white]hello world[-]!!!!!![-fg.red]
+
+[~br]
+
+[~date:HH:mm tt] hello world!!!!!!
+
+[~br]
+
+[[[~date:HH:mm]]] hello world!!!!!!
+```
+![Markup tldr](https://github.com/gmich/Gint/blob/features/out-markdown/Content/markup_tldr.png)
+
+## Rules
 
 ### Enclose format tags within square brackets [] aka "scope". 
   End tags should start with a dash symbol "-"
@@ -33,13 +57,13 @@
     [~tag that does not close] some text
 
 
-### All tags can have variables variables. Variables are parsed after a ":" character
+### All tags can have variables. Variables are parsed after a ":" character
 
 ####  Example:
     [tag:this is a variable] some text [-tag]
 
 
-### To escape reserved characters, like scope start "[" , insert it twice.
+### To escape reserved characters, like the character of scope start "[" , insert it twice.
 
 ####  Example:
     This [[ escapes the scope start character.
@@ -49,17 +73,17 @@
 ### A shortcut for closing the last tag is to use [-]
 
 #### Example:
-    [tag] Hello world [-]
+    [tag] This closes tag [-]
 
 
-### Any linting / parsing errors / warnings are added in the diagnostic collection
+### Any linting / parsing for warnings and errors are added in the diagnostic collection
 
 #### Example:
     [tag] Hello world
     Error: Unterminated tag.
 
-Markup writer API
-------------------
+## Markup writer API
+
         protected abstract bool OnLintingError(DiagnosticCollection diagnostics, string text);
         protected abstract void Bind(MarkupSyntaxToken[] tokens, string text, DiagnosticCollection diagnostics);
 
@@ -73,28 +97,3 @@ Markup writer API
         protected abstract void NewLine();
         protected abstract void PrintWhitespace(string whitespace);
         protected abstract void PrintText(string text);
-
-
-TLDR
-----
-
-```
-[fg.green]hello world[-fg.green]!!!!!!
-
-[~br]
-
-[fg.green]hello world[-]!!!!!!
-
-[~br]
-
-[fg.red,bg:white]hello world[-]!!!!!![-fg.red]
-
-[~br]
-
-[~date:HH:mm tt] hello world!!!!!!
-
-[~br]
-
-[[[~date:HH:mm]]] hello world!!!!!!
-```
-## ![Markup tldr](https://github.com/gmich/Gint/blob/features/out-markdown/Content/markup_tldr.png)
