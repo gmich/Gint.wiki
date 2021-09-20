@@ -21,7 +21,7 @@
 ```
 ![Markup tldr](https://github.com/gmich/Gint/blob/features/out-markdown/Content/markup_tldr.png)
 
-## Rules
+## Syntax
 
 ### Enclose format tags within square brackets [] aka "scope". 
   End tags should start with a dash symbol "-"
