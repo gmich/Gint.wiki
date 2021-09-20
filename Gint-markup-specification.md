@@ -1,5 +1,3 @@
-# Gint markup specification
-
 ## TLDR
 
 ```
