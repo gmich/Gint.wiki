@@ -19,7 +19,7 @@
 
 [[[~date:HH:mm]]] hello world!!!!!!
 ```
-![Markup tldr](https://github.com/gmich/Gint/blob/features/out-markdown/Content/markup_tldr.png)
+![Markup tldr](https://github.com/gmich/Gint/blob/main/resources/markup_tldr.png)
 
 ## Syntax
 
