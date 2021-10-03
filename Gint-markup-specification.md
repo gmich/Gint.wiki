@@ -1,15 +1,15 @@
 ## TLDR
 
 ```
-[fg.green]hello world[-fg.green]!!!!!!
+[fg:green]hello world[-fg]!!!!!!
 
 [~br]
 
-[fg.green]hello world[-]!!!!!!
+[fg:green]hello world[-]!!!!!!
 
 [~br]
 
-[fg.red,bg:white]hello world[-]!!!!!![-fg.red]
+[fg:red,bg:white]hello world[-]!!!!!![-fg]
 
 [~br]
 
